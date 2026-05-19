@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!--Pidiendo los datos basicos -->
+    <div>
+        <h2>Elemento 1</h2>
+        <input typer="number" id="R1" placeholder="Resistencia">
+        <input typer="number" id="I1" placeholder="Corriente">
+    </div>
+
+    <div>
+        <h2>Elemento 2</h2>
+        <input typer="number" id="R2" placeholder="Resistencia">
+        <input typer="number" id="I2" placeholder="Corriente">
+    </div>
+
+    <div>
+        <h2>Elemento 3</h2>
+        <input typer="number" id="R3" placeholder="Resistencia">
+        <input typer="number" id="I3" placeholder="Corriente">
+    </div>
+<br>
+    <!-- Boton para calcular los datos -->
+
+<button onclick="calcular()">Calcular</button>
+
+    <!-- Boton para mostrar tabla -->
+
+<button onclick="mostrar()">Mostrar</button>
+<div id="Resultado"></div>
+    <!-- JS -->
+
+    <script src="js/script.js"></script>
+</body>
+</html>
